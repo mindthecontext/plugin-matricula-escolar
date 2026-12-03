@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.29.1 · 2026-12-03
+
+El nombre legible de cada herramienta viaja ahora donde el directorio lo lee, así que las veintitrés aparecen con su título —«Buscar un colegio», «La red de un sostenedor»— y no con el nombre técnico. En 0.29.0 el título estaba puesto, pero en un campo que el formulario del directorio no mira. Los datos y las respuestas no cambian.
+
+- Herramientas: `asistencia`, `buscar_colegio`, `buscar_comuna`, `captacion_comuna`, `colegios_comuna`, `colegios_del_sostenedor`, `corredores_colegio`, `despues_de_octavo`, `ficha_colegio`, `flujos_colegio`, `guia_de_analisis`, `listar_cobertura`, `matriz_comuna`, `obtener_criterios`, `panorama_comuna`, `panorama_pais`, `panorama_region`, `plantilla_de_laminas`, `preguntas_abiertas`, `proyeccion_matricula`, `resultados_colegio`, `resultados_territorio`, `ver_cambios`
+- Skills: `empezar-aqui`, `graficar-y-reportar`, `leer-los-resultados`, `leer-un-colegio`, `leer-un-mercado`, `leer-un-territorio`, `leer-una-red`, `radiografia-de-mi-colegio`
+- Datos: `evidencia@4+directorio@3+agregados@3+resultados@11+cierres@2+proyecciones@2+asistencia@3+trayectoria8@2`
+
 ## v0.29.0 · 2026-12-03
 
 Cada herramienta se presenta con un nombre legible en la lista que ve el usuario: «La red de un sostenedor» en vez de `colegios_del_sostenedor`. Y el repositorio público del plugin pasa a tener una página de verdad —qué responde el saber, cómo se conecta, las veintitrés herramientas, las reglas de divulgación y lo que NO cubre— donde antes sólo había un aviso de que el paquete se genera solo. Los datos y las respuestas no cambian.
