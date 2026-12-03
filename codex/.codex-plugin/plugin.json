@@ -1,17 +1,27 @@
 {
   "name": "matricula-escolar",
-  "version": "0.28.0",
-  "description": "Matrícula escolar en Chile por colegio, comuna y red, 2004–2025: quién llega, quién se va y adónde, con divulgación aplicada y trazabilidad a los datos abiertos del Mineduc.",
+  "version": "0.29.0",
+  "description": "Matrícula escolar en Chile por colegio, comuna y red, 2004–2026: quién llega, quién se va y adónde, con divulgación aplicada y trazabilidad a los datos abiertos del Mineduc.",
   "author": {
     "name": "MindTheContext"
   },
   "repository": "https://github.com/mindthecontext/plugin-matricula-escolar",
-  "keywords": [],
+  "keywords": [
+    "matricula",
+    "colegios",
+    "educacion",
+    "escolar",
+    "chile",
+    "mineduc",
+    "paes",
+    "asistencia",
+    "sostenedores"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Matrícula Escolar",
-    "shortDescription": "Matrícula escolar en Chile por colegio, comuna y red, 2004–2025: quién llega, quién se va y adónde, con divulgación aplicada y trazabilidad a los datos abiertos del Mineduc.",
-    "longDescription": "Matrícula escolar en Chile por colegio, comuna y red, 2004–2025: quién llega, quién se va y adónde, con divulgación aplicada y trazabilidad a los datos abiertos del Mineduc."
+    "shortDescription": "Matrícula escolar en Chile por colegio, comuna y red, 2004–2026: quién llega, quién se va y adónde, con divulgación aplicada y trazabilidad a los datos abiertos del Mineduc.",
+    "longDescription": "Matrícula escolar en Chile por colegio, comuna y red, 2004–2026: quién llega, quién se va y adónde, con divulgación aplicada y trazabilidad a los datos abiertos del Mineduc."
   },
   "mcpServers": "./.mcp.json"
 }
